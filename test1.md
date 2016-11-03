@@ -43,5 +43,5 @@ var a = 'test'
 dfaf
 > dfafdf
 
-[GitHub](#user-content-aa1)
+[GitHub](#user-content-aa-1)
  <https://github.com/>
